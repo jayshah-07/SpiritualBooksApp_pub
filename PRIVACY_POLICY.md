@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** [Insert Date, e.g., March 29, 2026]
+**Effective Date:** [March 29, 2026]
 
 ## Introduction
 
